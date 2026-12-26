@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Palette of the original project: steel blue, light beige, red and night blue. */
+@theme {
+  --color-brand: #41697a;
+  --color-brand-dark: #2f4f5d;
+  --color-sand: #f9dbbb;
+  --color-accent: #c81e1e;
+  --color-accent-dark: #991b1b;
+  --color-ink: #2e3840;
+}
+
+body {
+  background: #fafaf9;
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
